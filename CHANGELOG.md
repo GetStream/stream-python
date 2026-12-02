@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [5.4.1](https://github.com/GetStream/stream-python/compare/v5.4.0...v5.4.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **ci:** align workflow token permissions with actual operations ([a7ee18d](https://github.com/GetStream/stream-python/commit/a7ee18dfd17accde34b00c36ac25fa6b6f874ec6))
+* **ci:** align workflow token permissions with actual operations ([7823caf](https://github.com/GetStream/stream-python/commit/7823cafff3655d3c306ee0aea804c85a4f8c3a57))
+
 ## [5.4.0](https://github.com/GetStream/stream-python/compare/v5.3.1...v5.4.0) (2025-09-30)
 
 ### [5.3.1](https://github.com/GetStream/stream-python/compare/v5.2.1...v5.3.1) (2023-10-25)
