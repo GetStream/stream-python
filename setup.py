@@ -21,7 +21,7 @@ setup(
     author=__maintainer__,
     author_email=__email__,
     url="http://github.com/GetStream/stream-python",
-    description="Client for getstream.io. Build scalable newsfeeds & activity streams in a few hours instead of weeks.",
+    description="Feeds v2 (legacy) client for getstream.io. For Feeds v3, use the getstream package.",
     long_description=long_description,
     long_description_content_type="text/markdown",
     project_urls={
