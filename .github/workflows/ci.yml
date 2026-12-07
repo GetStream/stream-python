@@ -40,6 +40,5 @@ jobs:
         env:
           STREAM_KEY: ${{ secrets.STREAM_KEY }}
           STREAM_SECRET: ${{ secrets.STREAM_SECRET }}
-          STREAM_REGION: us-east
           PYTHONPATH: ${{ github.workspace }}
         run: make test

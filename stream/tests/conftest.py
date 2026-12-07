@@ -39,13 +39,7 @@ async def async_client():
         )
         sys.exit(1)
 
-    client = connect(
-        key,
-        secret,
-        location=os.environ.get("STREAM_REGION") or "us-east",
-        timeout=30,
-        use_async=True,
-    )
+    client = connect(key, secret, timeout=30, use_async=True)
     wrapper(client._parse_response)
     yield client
 

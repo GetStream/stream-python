@@ -35,13 +35,7 @@ def connect_debug():
         )
         sys.exit(1)
 
-    return stream.connect(
-        key,
-        secret,
-        location=os.environ.get("STREAM_REGION") or "us-east",
-        timeout=30,
-        use_async=False,
-    )
+    return stream.connect(key, secret, timeout=30, use_async=False)
 
 
 client = connect_debug()
