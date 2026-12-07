@@ -107,7 +107,7 @@ class ClientTest(TestCase):
             self.assertEqual(feed_url, "http://localhost:8000/api/v1.0/meta/")
         else:
             self.assertEqual(
-                feed_url, "https://qa-api.stream-io-api.com/api/v1.0/meta/"
+                feed_url, "https://api.stream-io-api.com/api/v1.0/meta/"
             )
 
     def test_analytics_url(self):
@@ -121,7 +121,7 @@ class ClientTest(TestCase):
             )
         else:
             self.assertEqual(
-                feed_url, "https://qa.stream-io-api.com/analytics/v1.0/engagement/"
+                feed_url, "https://analytics.stream-io-api.com/analytics/v1.0/engagement/"
             )
 
     def test_personalization_url(self):
@@ -136,7 +136,7 @@ class ClientTest(TestCase):
         else:
             self.assertEqual(
                 feed_url,
-                "https://qa-personalization.stream-io-api.com/personalization/v1.0/recommended",
+                "https://personalization.stream-io-api.com/personalization/v1.0/recommended",
             )
 
     def test_api_url(self):
@@ -146,7 +146,7 @@ class ClientTest(TestCase):
             self.assertEqual(feed_url, "http://localhost:8000/api/v1.0/feed/")
         else:
             self.assertEqual(
-                feed_url, "https://qa-api.stream-io-api.com/api/v1.0/feed/"
+                feed_url, "https://api.stream-io-api.com/api/v1.0/feed/"
             )
 
     def test_collections_url_default(self):
