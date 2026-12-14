@@ -35,7 +35,7 @@ def connect_debug():
         )
         sys.exit(1)
 
-    return stream.connect(key, secret, location="qa", timeout=30, use_async=False)
+    return stream.connect(key, secret, timeout=30, use_async=False)
 
 
 client = connect_debug()
@@ -106,9 +106,7 @@ class ClientTest(TestCase):
         if self.local_tests:
             self.assertEqual(feed_url, "http://localhost:8000/api/v1.0/meta/")
         else:
-            self.assertEqual(
-                feed_url, "https://qa-api.stream-io-api.com/api/v1.0/meta/"
-            )
+            self.assertEqual(feed_url, "https://api.stream-io-api.com/api/v1.0/meta/")
 
     def test_analytics_url(self):
         feed_url = client.get_full_url(
@@ -121,7 +119,8 @@ class ClientTest(TestCase):
             )
         else:
             self.assertEqual(
-                feed_url, "https://qa.stream-io-api.com/analytics/v1.0/engagement/"
+                feed_url,
+                "https://analytics.stream-io-api.com/analytics/v1.0/engagement/",
             )
 
     def test_personalization_url(self):
@@ -136,7 +135,7 @@ class ClientTest(TestCase):
         else:
             self.assertEqual(
                 feed_url,
-                "https://qa-personalization.stream-io-api.com/personalization/v1.0/recommended",
+                "https://personalization.stream-io-api.com/personalization/v1.0/recommended",
             )
 
     def test_api_url(self):
@@ -145,9 +144,7 @@ class ClientTest(TestCase):
         if self.local_tests:
             self.assertEqual(feed_url, "http://localhost:8000/api/v1.0/feed/")
         else:
-            self.assertEqual(
-                feed_url, "https://qa-api.stream-io-api.com/api/v1.0/feed/"
-            )
+            self.assertEqual(feed_url, "https://api.stream-io-api.com/api/v1.0/feed/")
 
     def test_collections_url_default(self):
         c = stream.connect("key", "secret", location="")
