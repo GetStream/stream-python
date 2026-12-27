@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [5.4.2](https://github.com/GetStream/stream-python/compare/v5.4.1...v5.4.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* refuse an empty user id when creating a user token ([#158](https://github.com/GetStream/stream-python/issues/158)) ([dad4691](https://github.com/GetStream/stream-python/commit/dad46912e3c6ae56d3d77aa23d6113b330413c7e))
+
 ### [5.4.1](https://github.com/GetStream/stream-python/compare/v5.4.0...v5.4.1) (2026-12-02)
 
 
