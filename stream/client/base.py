@@ -372,6 +372,12 @@ class BaseStreamClient(AbstractStreamClient, ABC):
         self.base_analytics_url = "https://analytics.stream-io-api.com/analytics/"
 
     def create_user_token(self, user_id, **extra_data):
+        # A token whose user_id is missing or empty is not a user token.
+        if user_id is None or user_id == "":
+            raise ValueError("user_id is required")
+        # The API reads claim names ignoring case, so "User_ID" is a second user id.
+        if any(name.casefold() == "user_id" for name in extra_data):
+            raise ValueError("extra_data must not set user_id")
         payload = {"user_id": user_id}
         for k, v in extra_data.items():
             payload[k] = v

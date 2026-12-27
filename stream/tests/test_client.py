@@ -377,6 +377,15 @@ class ClientTest(TestCase):
         self.assertEqual(payload["client"], "python")
         self.assertEqual(payload["testing"], True)
 
+    def test_user_token_requires_user_id(self):
+        for user_id in (None, ""):
+            with self.assertRaises(ValueError):
+                self.c.create_user_token(user_id)
+
+    def test_user_token_rejects_second_user_id(self):
+        with self.assertRaises(ValueError):
+            self.c.create_user_token("user", User_ID="other")
+
     def test_add_activity(self):
         feed = getfeed("user", "py1")
         activity_data = {"actor": 1, "verb": "tweet", "object": 1}
